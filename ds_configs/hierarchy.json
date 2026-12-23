@@ -1,0 +1,124 @@
+{
+  "global_name": "chest_ct",
+  "fine_names": [
+    "spleen",
+    "kidney",
+    "gallbladder",
+    "liver",
+    "stomach",
+    "pancreas",
+    "adrenal_gland",
+    "kidney_cyst",
+    "portal_vein_and_splenic_vein",
+    "vertebrae",
+    "humerus",
+    "scapula",
+    "clavicula",
+    "ribs",
+    "sternum",
+    "costal_cartilages",
+    "cervical_esophagus",
+    "cricopharyngeal_inlet",
+    "left_heart_atrium",
+    "right_heart_atrium",
+    "left_heart_ventricle",
+    "right_heart_ventricle",
+    "aorta",
+    "pulmonary_vein",
+    "brachiocephalic_trunk",
+    "subclavian_artery",
+    "common_carotid_artery",
+    "brachiocephalic_vein",
+    "superior_vena_cava",
+    "inferior_vena_cava",
+    "trachea",
+    "bronchi",
+    "lung_upper_lobe_left",
+    "lung_lower_lobe_left",
+    "lung_upper_lobe_right",
+    "lung_middle_lobe_right",
+    "lung_lower_lobe_right",
+    "left_thyroid",
+    "right_thyroid"
+  ],
+  "coarse_groups": [
+    {
+      "name": "abdomen",
+      "children": [
+        "spleen",
+        "kidney",
+        "gallbladder",
+        "liver",
+        "stomach",
+        "pancreas",
+        "adrenal_gland",
+        "kidney_cyst",
+        "portal_vein_and_splenic_vein"
+      ],
+      "mask_mode": "derived_union"
+    },
+    {
+      "name": "bone",
+      "children": [
+        "vertebrae",
+        "humerus",
+        "scapula",
+        "clavicula",
+        "ribs",
+        "sternum",
+        "costal_cartilages"
+      ],
+      "mask_mode": "derived_union"
+    },
+    {
+      "name": "esophagus",
+      "children": ["cervical_esophagus", "cricopharyngeal_inlet"],
+      "mask_mode": "direct_whole"
+    },
+    {
+      "name": "heart",
+      "children": [
+        "left_heart_atrium",
+        "right_heart_atrium",
+        "left_heart_ventricle",
+        "right_heart_ventricle"
+      ],
+      "mask_mode": "direct_whole"
+    },
+    {
+      "name": "mediastinum",
+      "children": [
+        "aorta",
+        "pulmonary_vein",
+        "brachiocephalic_trunk",
+        "subclavian_artery",
+        "common_carotid_artery",
+        "brachiocephalic_vein",
+        "superior_vena_cava",
+        "inferior_vena_cava"
+      ],
+      "mask_mode": "derived_union"
+    },
+    {
+      "name": "trachea_and_bronchi",
+      "children": ["trachea", "bronchi"],
+      "mask_mode": "derived_union"
+    },
+    {
+      "name": "lung",
+      "children": [
+        "lung_upper_lobe_left",
+        "lung_lower_lobe_left",
+        "lung_upper_lobe_right",
+        "lung_middle_lobe_right",
+        "lung_lower_lobe_right"
+      ],
+      "mask_mode": "derived_union"
+    },
+    {
+      "name": "thyroid",
+      "children": ["left_thyroid", "right_thyroid"],
+      "mask_mode": "direct_whole"
+    }
+  ]
+}

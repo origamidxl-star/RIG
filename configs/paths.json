@@ -1,0 +1,6 @@
+{
+  "radgenome_reports": "data/RadGenome-ChestCT/dataset/radgenome_files",
+  "ct_rate": "data/CT-RATE",
+  "ctrg_annotation": "data/CTRG/annotation.json",
+  "ctrg_split": "data/CTRG/ctrg_combined_reports_rm_region_text.csv"
+}
