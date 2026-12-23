@@ -9,7 +9,6 @@ This repository includes data preparation code, evaluation scripts, and [aggrega
 - [x] Release the [data preparation code](scripts/prepare.py).
 - [x] Publish [aggregate results](#results) for RadGenome-ChestCT and CTRG-Chest-548K.
 - [x] Release the [evaluation scripts](#evaluation).
-- [ ] Release per-case report predictions for RadGenome-ChestCT and CTRG-Chest-548K.
 - [ ] Release the RIG model and its training and inference code upon paper acceptance.
 
 ## Framework
